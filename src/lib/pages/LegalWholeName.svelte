@@ -71,7 +71,7 @@
 
     <div class="flex w-full max-w-sm flex-col border-b text-base">
         <Label class="font-bold text-base">
-            <i>Full Legal Name</i> you entered
+            <i>{LEGAL_WHOLE__LABEL}</i> you entered
         </Label>
         <i>&lpar;if you need to adjust anything, re-enter above&rpar;</i>
         <br />
