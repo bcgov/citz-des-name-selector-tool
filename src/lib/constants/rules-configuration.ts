@@ -18,7 +18,7 @@ export const RULES = {
             },
             count: {
                 id: 103,
-                value: 1,
+                value: 99,
                 errorText: 'Up to 1 name for this field',
             },
         },
@@ -77,7 +77,7 @@ export const RULES = {
             },
             count: {
                 id: 111,
-                value: 1,
+                value: 99,
                 errorText: 'Up to 1 name for this field',
             },
         },
