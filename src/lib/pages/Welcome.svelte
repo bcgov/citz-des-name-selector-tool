@@ -24,8 +24,9 @@
                     Learn more <a
                         href="https://www2.gov.bc.ca/gov/content?id=666A1FD778FA437994E419A98662ED5C"
                         title="Including Indigenous languages in government records, systems and services"
-                        >here</a
                     >
+                        here
+                    </a>
                 </p>
             </div>
         </div>
