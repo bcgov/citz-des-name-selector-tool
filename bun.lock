@@ -7,7 +7,7 @@
       "dependencies": {
         "@bcgov/bc-sans": "^2.1.0",
         "@bcgov/design-tokens": "^3.2.0",
-        "@lucide/svelte": "^0.559.0",
+        "@lucide/svelte": "^1.92.0",
         "clsx": "^2.1.1",
         "tailwind-merge": "^3.4.0",
         "tailwind-variants": "^3.2.2",
@@ -54,7 +54,7 @@
 
     "@jridgewell/trace-mapping": ["@jridgewell/trace-mapping@0.3.31", "", { "dependencies": { "@jridgewell/resolve-uri": "^3.1.0", "@jridgewell/sourcemap-codec": "^1.4.14" } }, "sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw=="],
 
-    "@lucide/svelte": ["@lucide/svelte@0.559.0", "", { "peerDependencies": { "svelte": "^5" } }, "sha512-ZIGuYvrayrbPR/GhNlhvFXesH45LyEz38WphtkIu6UEyKZsFnGHFQD7CAXDOoum6JiqN2PSIxilVRcHwWLBmoQ=="],
+    "@lucide/svelte": ["@lucide/svelte@1.92.0", "", { "peerDependencies": { "svelte": "^5" } }, "sha512-dcz3GF3CRZ16nEGV4wp8XwZNvoJLr8ccqKu3+XSn2DlYbWU6AL7C1CfCGfz9txtKX/REC9D+M5fBby5piY/Big=="],
 
     "@oxc-project/types": ["@oxc-project/types@0.161.0", "", {}, "sha512-9vJdwWhmlmA/bqykS4fdREI7aDvCjoYucXAB8ARsIZWFLx/1NeNXhTPgQab6ZuDp99exJXBlY1mY/oJf7rXYqg=="],
 
