@@ -10,11 +10,11 @@
 
     <p>
         Government is consulting Indigenous Peoples regarding an interim
-        solution that will include developing an <strong
-            >alternate spelling</strong
-        > of an Indigenous language name using English alphabet characters. This alternate
-        spelling will be used in systems that are not yet able to accommodate Indigenous
-        characters.
+        solution that will include developing an <strong>
+            alternate spelling
+        </strong> of an Indigenous language name using English alphabet characters.
+        This alternate spelling will be used in systems that are not yet able to accommodate
+        Indigenous characters.
     </p>
 
     <p>

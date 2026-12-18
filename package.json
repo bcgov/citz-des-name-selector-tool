@@ -20,7 +20,7 @@
         "@types/node": "^24.10.1",
         "bits-ui": "^2.11.0",
         "prettier": "^3.8.1",
-        "prettier-plugin-svelte": "^3.5.0",
+        "prettier-plugin-svelte": "^4.2.0",
         "svelte": "^5.61.1",
         "svelte-check": "^4.3.4",
         "tailwindcss": "^4.1.17",
